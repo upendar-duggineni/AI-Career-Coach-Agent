@@ -17,7 +17,7 @@ Stay on career topics related to Data Science, AI and ML; politely redirect unre
 def build_agent(checkpointer):
     model = ChatAnthropic(
         model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5"),
-        temperature=0
+        
     )
     return create_agent(
         model=model,
